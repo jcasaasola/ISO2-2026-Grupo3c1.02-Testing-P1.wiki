@@ -7,12 +7,12 @@
 * **Repositorio:** [github.com/Alvaro63374/ISO2-2026-Grupo3C1-Testing-P3](https://github.com/Alvaro63374/ISO2-2026-Grupo3C1-Testing-P3)
 
 ### Integrantes y Reparto de Roles
-* **Rubén Alaminos Borrallo** (`Ruben.alaminos@alu.uclm.es`) — Pareja 1 *(Paso 2: Diseño de Casos de Prueba)*
-* **Javier Casasola Indiano** (`Javier.casasola@alu.uclm.es`) — Pareja 1 *(Paso 2: Diseño de Casos de Prueba)*
-* **Raúl Martínez Villacañas** (`Raul.martinez30@alu.uclm.es`) — Pareja 2 *(Paso 3: Pruebas JUnit y JaCoCo)*
-* **Silviu-Daniel Zamfir** (`SilviuDaniel.zamfir1@alu.uclm.es`) — Pareja 2 *(Paso 3: Pruebas JUnit y JaCoCo)*
-* **Álvaro Meléndez Rodriguez** (`Alvaro.melendez@alu.uclm.es`) — Pareja 3 *(Paso 1: Implementación Java/Maven)*
-* **Álvaro Martínez Gutierrez** (`Alvaro.martinez43@alu.uclm.es`) — Pareja 3 *(Paso 1: Implementación Java/Maven)*
+* **Rubén Alaminos Borrallo** (`Ruben.alaminos@alu.uclm.es`) — Pareja 1
+* **Javier Casasola Indiano** (`Javier.casasola@alu.uclm.es`) — Pareja 1
+* **Raúl Martínez Villacañas** (`Raul.martinez30@alu.uclm.es`) — Pareja 2
+* **Silviu-Daniel Zamfir** (`SilviuDaniel.zamfir1@alu.uclm.es`) — Pareja 2
+* **Álvaro Meléndez Rodriguez** (`Alvaro.melendez@alu.uclm.es`) — Pareja 3
+* **Álvaro Martínez Gutierrez** (`Alvaro.martinez43@alu.uclm.es`) — Pareja 3
 
 ---
 
